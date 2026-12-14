@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seerat E Marryum | AI & Cybersecurity Researcher</title>
+<meta name="claude:search" content="Personal academic portfolio of Seerat E Marryum, a computer science graduate from Pakistan applying to MS and PhD programs. Covers AI security, vulnerability research, explainable and transparent AI, cybersecurity training, CTFs, projects, honors and CV. Dark and light research-portfolio site.">
+<meta name="description" content="Portfolio of Seerat E Marryum: BS Computer Science (CGPA 3.86/4.0), research in AI security, vulnerability discovery and explainable, transparent AI.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4EDE3;--surface:#FFFFFF;--ink:#2B1D40;--muted:#6E6180;--line:#E2D6C4;--accent:#5B2E91;--accent2:#A8845C;--on-accent:#fff;
+--serif:'Newsreader',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1F1632;--surface:#2B2044;--ink:#F4EDE3;--muted:#C9BDD8;--line:#44355F;--accent:#C4A7F0;--accent2:#D9C3A0;--on-accent:#1F1632}}
+:root[data-theme="dark"]{--bg:#1F1632;--surface:#2B2044;--ink:#F4EDE3;--muted:#C9BDD8;--line:#44355F;--accent:#C4A7F0;--accent2:#D9C3A0;--on-accent:#1F1632}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans)}
+a{color:var(--accent)}a:focus-visible,button:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:calc(12px + env(safe-area-inset-top,0px)) 24px 12px}
+nav{max-width:1040px;margin:auto;display:flex;gap:20px;align-items:center;flex-wrap:wrap;font-size:15px}
+nav b{font:500 20px var(--serif);margin-right:auto}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--ink)}
+#t{background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:4px 10px;cursor:pointer;font:inherit;font-size:14px}
+main{max-width:1040px;margin:auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding:72px 0 64px}
+h1{font:500 clamp(40px,6vw,68px)/1.05 var(--serif);margin:0 0 20px;letter-spacing:-.02em}
+.lead{font:400 21px/1.55 var(--serif);color:var(--muted);max-width:34em;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:99px;text-decoration:none;font-weight:500;border:1px solid var(--accent);color:var(--accent)}
+.btn.p{background:var(--accent);color:var(--on-accent)}
+.iris{width:100%;max-width:360px;justify-self:center}
+.ring{transform-origin:200px 200px;animation:spin 14s linear 1 both}
+@keyframes spin{from{transform:rotate(-120deg);opacity:.2}to{transform:rotate(0);opacity:1}}
+@media (prefers-reduced-motion:reduce){.ring{animation:none}html{scroll-behavior:auto}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:10px;background:var(--surface);margin-bottom:24px}
+.stats div{padding:18px 20px;border-right:1px solid var(--line)}.stats div:last-child{border:0}
+.stats strong{display:block;font:500 28px var(--serif)}.stats span{font-size:14px;color:var(--muted)}
+section{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:56px 0;border-top:1px solid var(--line)}
+h2{font:500 28px/1.2 var(--serif);margin:0;position:sticky;top:90px;align-self:start}
+h3{font:500 21px/1.3 var(--serif);margin:0 0 4px}
+.item{margin-bottom:30px}.item:last-child{margin-bottom:0}
+.meta{color:var(--muted);font-size:15px;margin:0 0 8px}
+p{margin:0 0 10px}ul{margin:8px 0 0;padding-left:20px}li{margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tags span{font-size:14px;padding:3px 11px;border:1px solid var(--line);border-radius:99px;background:var(--surface);color:var(--muted)}
+.hl{border-left:3px solid var(--accent2);padding-left:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.skills dt{font-weight:600;margin-top:12px}.skills dd{margin:2px 0 0;color:var(--muted)}
+footer{max-width:1040px;margin:auto;padding:40px 24px 60px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+@media (max-width:800px){.hero,section,.grid2{grid-template-columns:1fr}.hero{padding-top:40px}.iris{max-width:240px;order:-1;justify-self:start}
+.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+h2{position:static}section{gap:20px;padding:40px 0}}
+.viz{justify-self:center;width:100%;max-width:360px}.viz .iris{max-width:100%}
+#probe{transition:cx .25s,cy .25s}
+.cap{min-height:5.4em;margin:10px 0 8px;font-size:15px;color:var(--muted);border-left:3px solid var(--accent2);padding-left:12px}
+button.btn{background:none;font:inherit;font-weight:500;cursor:pointer}
+button.btn:hover,.btn:hover{background:var(--accent);color:var(--on-accent)}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent2);z-index:9}
+nav a.on{color:var(--ink);box-shadow:0 2px 0 var(--accent)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.chip{font:inherit;font-size:14px;padding:4px 14px;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.proj[hidden]{display:none}
+.grid2 .item{margin:0;padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--surface);transition:border-color .2s,transform .2s}
+.grid2 .item:hover{border-color:var(--accent);transform:translateY(-3px)}
+.tags span:hover{border-color:var(--accent2);color:var(--ink)}
+@media (max-width:800px){.viz{order:-1;justify-self:start;max-width:280px}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header><nav>
+<b>Seerat E Marryum</b>
+<a href="#research">Research Experience</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#honors">Honors</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<button id="t" type="button" aria-label="Switch colour theme">Theme</button>
+</nav></header>
+<main>
+<div class="hero">
+<div>
+<h1>Computer science graduate researching AI security and explainable, transparent AI.</h1>
+<p class="lead">My background is in deep learning, penetration testing and cybersecurity training. I want to research how to find hidden vulnerabilities in AI models, systems and software, and propose fixes grounded in foundational architecture, so AI is explainable rather than a black box. I’m applying to MS and PhD programs.</p>
+</div>
+<div class="viz"><svg class="iris" viewBox="0 0 400 400" role="group" aria-label="Interactive layered network. Select a node to inspect it.">
+<g fill="none" stroke-linecap="round">
+<circle cx="200" cy="200" r="185" stroke="var(--line)" stroke-width="2"/>
+<g class="ring" stroke="var(--muted)" stroke-width="1.5" opacity=".7">
+<path d="M90 120L200 90M90 120L200 160M90 200L200 160M90 200L200 240M90 280L200 240M90 280L200 310M200 90L310 140M200 160L310 140M200 160L310 260M200 240L310 140M200 240L310 260M200 310L310 260"/></g>
+<g id="nodes"></g>
+<circle id="probe" cx="200" cy="240" r="34" stroke="var(--accent2)" stroke-width="3" stroke-dasharray="6 7" pointer-events="none"/>
+</g>
+</svg>
+<p class="cap" id="cap" aria-live="polite"></p>
+<button class="btn" id="scan" type="button">Run a scan</button>
+</div>
+</div>
+
+<div class="stats">
+<div><strong>3.86</strong><span>CGPA, ranked 2nd of 110+</span></div>
+<div><strong>100+</strong><span>interns led in cybersecurity</span></div>
+<div><strong>93%+</strong><span>accuracy, Iris Guard project</span></div>
+<div><strong>7.0</strong><span>IELTS Academic overall</span></div>
+</div>
+
+<section id="research"><h2>Research Experience</h2><div>
+<p>I want to find the vulnerabilities that hide in AI models, systems and software, and fix them at the level of foundational architecture instead of patching around a black box. My goal is AI that is explainable and transparent by design, so its behavior can be inspected, tested and trusted.</p>
+<div class="tags"><span>AI security</span><span>Vulnerability research</span><span>Explainable AI</span><span>Transparent architectures</span><span>Adversarial ML</span><span>Secure software</span><span>Deep learning</span></div>
+<div class="item hl" style="margin-top:28px"><h3>Biometric privacy and GANs</h3>
+<p>Research on biometric data privacy leakage in generative adversarial networks.</p>
+<p>Paper is submitted for publication</p>
+</div>
+</div>
+
+</section>
+
+<section id="projects"><h2>Projects</h2><div>
+<div class="chips" role="group" aria-label="Filter projects"><button class="chip" data-k="all" aria-pressed="true" type="button">All</button><button class="chip" data-k="ai" aria-pressed="false" type="button">AI</button><button class="chip" data-k="sec" aria-pressed="false" type="button">Security</button><button class="chip" data-k="sys" aria-pressed="false" type="button">Systems</button></div>
+<div class="item proj" data-k="ai sec"><h3>Iris Guard: AI-powered iris authentication</h3>
+<p class="meta">Final year project, 2025–2026 · Python, PyTorch, OpenCV, GANs</p>
+<p>A three-stage iris authentication pipeline designed to detect AI-generated spoofing attacks.</p>
+<ul><li>Iris validation, GAN-based presentation attack detection, and open-set recognition using probabilistic modeling.</li>
+<li>Adversarial training to harden the system against synthetic biometrics.</li>
+<li>Trained on CASIA Iris, UBIRIS and MMU for cross-domain generalization, reaching over 93% accuracy with ResNet features and cosine matching.</li>
+<li>Explainable AI components for interpreting authentication decisions.</li></ul></div>
+<div class="grid2">
+<div class="item proj" data-k="sec"><h3>DevBot: Build, Break, Secure</h3><p class="meta">Node.js, Express, MongoDB · Sep 2025</p><p>A deliberately vulnerable app covering XSS, SQL injection, IDOR and SSRF, paired with a refactored secure version demonstrating mitigation strategies.</p></div>
+<div class="item proj" data-k="sec sys"><h3>Security Threat Intelligence Dashboard</h3><p class="meta">JavaScript, Node.js · Nov 2025</p><p>Aggregates multi-source threat feeds and visualizes incidents and patterns in one place.</p></div>
+<div class="item proj" data-k="sec"><h3>Recon automation tool</h3><p class="meta">Python, Nmap · Jun 2025</p><p>A Python wrapper around Nmap scanning workflows for rapid target enumeration, with structured output for penetration testing reports.</p></div>
+<div class="item proj" data-k="sys"><h3>Omni Wheel maze-solving robot</h3><p class="meta">Python, embedded systems · Dec 2024</p><p>Pathfinding and real-time motor control for an autonomous omni-directional robot.</p></div>
+</div></div></section>
+
+<section id="experience"><h2>Experience & education</h2><div>
+<div class="item"><h3>BS Computer Science</h3><p class="meta">Pak-Austria Fachhochschule: Institute of Applied Sciences & Technology · Oct 2022 – Jun 2026</p>
+<p>CGPA 3.86/4.0, ranked 2nd in a batch of 110+. Full merit scholarship, Rector’s List three times, Dean’s List four times. Nominated by the university for an exchange semester and received a letter of acceptance from the University of Applied Sciences Upper Austria, Hagenberg Campus (2025).</p></div>
+<div class="item"><h3>Senior Cybersecurity Trainer</h3><p class="meta">SecuredXWave LLP, PAF-IAST · Jul – Aug 2026</p>
+<p>Led a six-week program for 100+ interns across networking, Linux, penetration testing, digital forensics, SIEM, OSINT and incident analysis, using TryHackMe, Wazuh and MITRE ATT&CK.</p></div>
+<div class="item"><h3>Teaching Assistant</h3><p class="meta">Pak-Austria Fachhochschule · Feb 2024 – Jun 2026</p>
+<p>Supported 140–190 students a semester across seven courses, from Operating Systems and OOP to Calculus and Linear Algebra. Designed and graded assessments and gave individual feedback.</p></div>
+<div class="item"><h3>Cybersecurity Lead</h3><p class="meta">Google Developer Group on Campus · Oct 2024 – Sep 2025</p>
+<p>Ran campus security workshops, including Linux for Hackers for 30+ freshmen.</p></div>
+<div class="item"><h3>Cybersecurity Fellow</h3><p class="meta">Bytewise Ltd (Jun – Sep 2024) · Buildables (Aug – Nov 2025)</p>
+<p>At Bytewise: penetration testing labs, SIEM, cryptography and GRC exposure, and named “Top Cybersecurity Fellow” and “Fellow of the Month”. At Buildables: web and network vulnerability assessment, OSINT, and the DevBot project.</p></div>
+</div></section>
+
+<section id="honors"><h2>Honors & community</h2><div>
+<ul>
+<li>National Skills Competency Test (HEC / Virtual University): 75/100, top 1% nationwide.</li>
+<li>US Cyber Open CTF 2026: 171st of 549 participants.</li>
+<li>Bugcrowd Black Hat USA CTF 2025: 109th of 397 teams, with SheSec Pakistan.</li>
+<li>Ignite National CTF: 6th of 23 teams.</li>
+<li>Youngest panel speaker at Cyber Fest, UET Peshawar 2025, on women’s digital security.</li>
+<li>Technical judge for the CTF at TechJam 2026, PAF-IAST.</li>
+<li>Aspire Leaders Program, Cohort 4 (Harvard-affiliated leadership program), 2025.</li>
+<li>Selected by M-Tech, PAF-IAST for excellence in academia and social work (Batch 2022–2026).</li>
+</ul></div></section>
+
+<section id="skills"><h2>Skills</h2>
+<dl class="skills" style="margin:0">
+<dt>Languages</dt><dd>Python, C/C++, JavaScript, SQL, Bash</dd>
+<dt>ML & frameworks</dt><dd>PyTorch, TensorFlow, OpenCV, Node.js, Express.js, Flutter</dd>
+<dt>Security tools</dt><dd>Nmap, Nikto, Burp Suite, Metasploit, Wireshark, Autopsy, OSINT Framework</dd>
+<dt>Concepts</dt><dd>Adversarial AI, GANs, penetration testing, digital forensics, incident response</dd>
+<dt>Certifications</dt><dd>CEHPT (CyberLand Sec), Security Blue Team digital forensics, APIsec University API security, Deloitte, PwC, Tata and Mastercard cybersecurity job simulations (Forage), and more. All verifiable on LinkedIn.</dd>
+</dl></section>
+
+<section id="contact"><h2>Contact</h2><div>
+<p>I’m open to conversations with supervisors and admissions committees about MS and PhD positions in AI security and transparent, explainable AI.</p>
+<div class="btns"><a class="btn p" href="mailto:marryumseerat@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/seeratemarryum">LinkedIn</a><a class="btn" href="https://github.com/seeratmarryum">GitHub</a></div>
+<p class="meta" style="margin-top:14px">References are listed in my CV.</p>
+</div></section>
+</main>
+<footer>© 2026 Seerat E Marryum</footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('t');
+b.addEventListener('click',function(){var d=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');r.setAttribute('data-theme',d==='dark'?'light':'dark')});})();
+</script>
+<script>
+(function(){
+var P=[[90,120],[90,200],[90,280],[200,90],[200,160],[200,240],[200,310],[310,140],[310,260]];
+var M=["Input layer: crafted inputs can slip past validation.","Input layer: preprocessing trusts data it should check.","Input layer: a hidden channel for poisoned training data.","Hidden layer: a feature that flips under tiny perturbations.","Hidden layer: a decision path nobody can explain.","Hidden layer: an unstated assumption an attacker can break.","Hidden layer: a dependency that leaks internal state.","Output layer: confidence scores reveal more than they should.","Output layer: a failure that looks like a correct answer."];
+var ns='http://www.w3.org/2000/svg',g=document.getElementById('nodes'),pr=document.getElementById('probe'),cap=document.getElementById('cap'),els=[];
+function sel(i){var p=P[i];pr.setAttribute('cx',p[0]);pr.setAttribute('cy',p[1]);els.forEach(function(e,j){e.setAttribute('fill',j===i?'var(--accent2)':'var(--surface)');e.setAttribute('stroke',j===i?'var(--accent2)':'var(--accent)')});cap.textContent='Illustration of where weak points can hide. '+M[i]+' Select any node to inspect it.';}
+P.forEach(function(p,i){var c=document.createElementNS(ns,'circle');c.setAttribute('cx',p[0]);c.setAttribute('cy',p[1]);c.setAttribute('r',13);c.setAttribute('stroke-width',3);c.setAttribute('tabindex',0);c.setAttribute('role','button');c.setAttribute('aria-label','Inspect node '+(i+1));c.style.cursor='pointer';c.addEventListener('click',function(){sel(i)});c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();sel(i)}});g.appendChild(c);els.push(c)});
+sel(5);
+document.getElementById('scan').addEventListener('click',function(){var n=0,t=setInterval(function(){sel(Math.floor(Math.random()*P.length));if(++n>7)clearInterval(t)},180)});
+var chips=document.querySelectorAll('.chip'),pj=document.querySelectorAll('.proj');
+chips.forEach(function(c){c.addEventListener('click',function(){chips.forEach(function(x){x.setAttribute('aria-pressed',x===c)});var k=c.dataset.k;pj.forEach(function(p){p.hidden=!(k==='all'||p.dataset.k.split(' ').indexOf(k)>-1)})})});
+var links=document.querySelectorAll('nav a'),bar=document.getElementById('bar');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section').forEach(function(s){io.observe(s)});
+addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+})();
+</script>
+</body>
+</html>
